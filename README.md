@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**1px124124/1px124124** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+计算机方向的学生，关注系统底层与算法。目前在准备考研，平时写点 C / Python 小工具练手。
 
-Here are some ideas to get you started:
+- 🔭 正在做：数据结构与操作系统笔记整理、C 语言练习
+- 🌱 正在学：计算机网络、操作系统原理、算法与数据结构
+- 💬 可以聊：408 复习规划、C 语言指针与内存、算法题思路
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 技术栈
+
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+
+## 📊 GitHub 统计
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=1px124124&show_icons=true&hide_title=false)
+
+## 📫 联系我
+
+- GitHub: [@1px124124](https://github.com/1px124124)
