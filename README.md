@@ -14,9 +14,10 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
-## 📊 GitHub 统计
+## 📊 GitHub
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=1px124124&show_icons=true&hide_title=false)
+![followers](https://img.shields.io/github/followers/1px124124?style=flat-square&logo=github&label=Followers)
+![stars](https://img.shields.io/github/stars/1px124124?style=flat-square&logo=github&label=Stars)
 
 ## 📫 联系我
 
